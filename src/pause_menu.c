@@ -349,7 +349,7 @@ void PauseMenuScreenHandler(void)
         }
     }
 
-    if (option >= 1)
+    if (option != 0)
     {
         option = gUnk_081166F8[gPauseMenuType][option - 1];
     }

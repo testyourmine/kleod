@@ -273,6 +273,7 @@ SECTIONS {
         src/data/data_080D2E88.o(.rodata);
         src/data/trig.o(.rodata);
         asm/data/data_080D9094.o(.rodata);
+        src/data/data_08116888.o(.rodata);
         src/code_0803C808.o(.rodata);
         src/game_over.o(.rodata);
         src/vision_select.o(.rodata);

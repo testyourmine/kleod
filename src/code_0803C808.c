@@ -18,6 +18,7 @@
 #include "data/data_08077E28.h"
 #include "data/data_0807D808.h"
 #include "data/data_080D2E88.h"
+#include "data/data_08116888.h"
 #include "data/trig.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
@@ -36,20 +37,6 @@ struct Unk_080E2B64 {
     u8 pad2A[0x2C - 0x2A];
 };
 extern struct Unk_080E2B64 gUnk_080E2B64[6][8][0x64];
-
-extern const s8 gUnk_08116888[6][2];
-extern const u8 gUnk_081168DC[6];
-extern const u8 gUnk_081168E2[4];
-extern struct Unk_0803D4AC gUnk_081168E8[];
-extern const u8 gUnk_081169F9[3][3];
-extern const u8 gUnk_08116A02[4][5];
-extern u8 gUnk_08116A46[4][2];
-extern u16 gUnk_08116A4E[4][4];
-extern const u8 gUnk_08116A6E[4][6];
-extern const u8 gUnk_08116A86[5][6];
-extern const u8 gUnk_08116AA4[3];
-extern const u8 gUnk_08116AA7[3];
-extern const u8 gUnk_0811710A[6];
 
 extern const struct Unk_0300466C *gUnk_0818B8E0[6][9];
 extern const void *gUnk_0818B9F8[];
@@ -1106,15 +1093,13 @@ void sub_0803D90C(u8 slot)
                 {
                     if ((gEntityInfo[0].xPosBg2 < gEntityInfo[slot].xPosBg2) && (gEntityInfo[slot].hvFlip == 0))
                     {
-                        s32 tmp; // FAKE
                         gEntityInfo[slot].hvFlip = 1;
-                        gUnk_03005400.unkF = tmp = -gUnk_03005400.unkF;
+                        gUnk_03005400.unkF = -1 * gUnk_03005400.unkF;
                     }
                     else if ((gEntityInfo[0].xPosBg2 > gEntityInfo[slot].xPosBg2) && (gEntityInfo[slot].hvFlip == 1))
                     {
-                        s32 tmp; // FAKE
                         gEntityInfo[slot].hvFlip = 0;
-                        gUnk_03005400.unkF = tmp = -gUnk_03005400.unkF;
+                        gUnk_03005400.unkF = -1 * gUnk_03005400.unkF;
                     }
                 }
                 else

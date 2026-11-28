@@ -6521,6 +6521,142 @@
         "size": 1
     },
     {
+        "path": "unk_116AAA.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116AAA"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116B0A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116B0A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116B6A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116B6A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116BCA.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116BCA"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116C2A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116C2A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116C8A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116C8A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116CEA.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116CEA"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116D4A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116D4A"
+        },
+        "size": 1
+    },    
+    {
+        "path": "unk_116DAA.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116DAA"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116E0A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116E0A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116E6A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116E6A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116ECA.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116ECA"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116F2A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116F2A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116F8A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116F8A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116FEA.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x116FEA"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_11704A.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x11704A"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_1170AA.pal",
+        "count": "0x60",
+        "addr": {
+            "us": "0x1170AA"
+        },
+        "size": 1
+    },
+    {
         "path": "unk_18BBBC.bin",
         "count": "0x89",
         "addr": {

@@ -13,6 +13,7 @@
 #include "data/data_08077E28.h"
 #include "data/data_0807D808.h"
 #include "data/data_080D2E88.h"
+#include "data/data_08116888.h"
 #include "data/trig.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
@@ -49,11 +50,6 @@ struct Unk_080D90D0 {
     u8 pad2[0x4 - 0x2];
 };
 extern struct Unk_080D90D0 gUnk_080D90D0[];
-
-extern const s8 gUnk_081168AC[][4];
-extern const s8 gUnk_081168C4[][4];
-extern const u8 gUnk_08116A26[][4];
-extern const u8 gUnk_08116A36[][4];
 
 extern const s8 gUnk_0818B8D0[8][2];
 

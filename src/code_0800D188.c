@@ -14,6 +14,7 @@
 #include "data/data_0805C4E8.h"
 #include "data/data_0807D808.h"
 #include "data/data_080D2E88.h"
+#include "data/data_08116888.h"
 #include "data/trig.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
@@ -22,8 +23,6 @@ extern const struct Unk_0300466C *gUnk_0818B8E0[6][9];
 
 extern s8 gUnk_080D90B8[0x16];
 extern s8 gUnk_080D9110[0x40];
-extern u8 gUnk_08116894[6][4];
-extern u8 gUnk_08116A16[4][4];
 extern const void *gUnk_0818B7DC[];
 extern void *gUnk_0818B9B8[4][4];
 

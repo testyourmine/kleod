@@ -602,8 +602,8 @@ struct Unk_03005400 {
     /* 0x0E_4 */ u8 unkE_7:1;
     /* 0x0F */ s8 unkF;  // X velocity?
     /* 0x10 */ s8 unk10; // Y velocity?
-    /* 0x11 */ u8 unk11; // X acceleration?
-    /* 0x12 */ u8 unk12; // Y acceleration?
+    /* 0x11 */ s8 unk11; // X acceleration?
+    /* 0x12 */ s8 unk12; // Y acceleration?
     /* 0x13 */ u8 unk13;
     /* 0x14 */ u8 unk14;
     /* 0x15 */ s8 unk15;
@@ -966,9 +966,9 @@ struct Unk_0803D4AC {
     /* 0x2 */ u8 unk2;
     /* 0x3 */ s8 unk3;
     /* 0x4 */ s8 unk4;
-    /* 0x5 */ u8 unk5;
-    /* 0x6 */ u8 unk6;
-    /* 0x7 */ u8 pad7[0x8 - 0x7];
+    /* 0x5 */ s8 unk5;
+    /* 0x6 */ s8 unk6;
+    /* 0x7 */ u8 unk7;
 }; /* size = 0x8 */
 extern struct Unk_0803D4AC gUnk_03003620;
 
