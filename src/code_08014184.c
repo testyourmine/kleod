@@ -13,43 +13,12 @@
 #include "data/data_08077E28.h"
 #include "data/data_0807D808.h"
 #include "data/data_080D2E88.h"
+#include "data/data_080D9094.h"
+#include "data/data_080E2A7C.h"
 #include "data/data_08116888.h"
 #include "data/trig.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
-
-extern const s8 gUnk_080E2AB4[7][6];
-extern const u8 gUnk_080E2ADE[][2];
-extern const u8 gUnk_080E2AF2[3];
-extern const s8 gUnk_080E2AF5[][6];
-
-extern const u8 gUnk_080E2B49[3];
-extern const s8 gUnk_080E2B4C[][2];
-extern const u8 gUnk_080E2B52[];
-extern const u8 gUnk_080E2B5E[3];
-
-struct Unk_080E2B64_0 {
-    u16 unk0;
-    u16 unk2;
-    u8 unk4;
-    u8 unk5;
-    u16 unk6;
-};
-struct Unk_080E2B64 {
-    struct Unk_080E2B64_0 unk0[5];
-    u8 unk28;
-    u8 unk29;
-    u8 pad2A[0x2C - 0x2A];
-};
-extern struct Unk_080E2B64 gUnk_080E2B64[6][8][0x64];
-
-struct Unk_080D90D0 {
-    u8 unk0;
-    s8 unk1_0:4;
-    s8 unk1_4:4;
-    u8 pad2[0x4 - 0x2];
-};
-extern struct Unk_080D90D0 gUnk_080D90D0[];
 
 extern const s8 gUnk_0818B8D0[8][2];
 

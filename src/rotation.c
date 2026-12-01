@@ -6,24 +6,10 @@
 #include "data/data_0805C4E8.h"
 #include "data/data_0807D808.h"
 #include "data/data_080D2E88.h"
+#include "data/data_080E2A7C.h"
 #include "data/trig.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
-
-struct Unk_080E2B64_0 {
-    u16 unk0;
-    u16 unk2;
-    u8 unk4;
-    u8 unk5;
-    u16 unk6;
-};
-struct Unk_080E2B64 {
-    struct Unk_080E2B64_0 unk0[5];
-    u8 unk28;
-    u8 unk29;
-    u8 pad2A[0x2C - 0x2A];
-};
-extern struct Unk_080E2B64 gUnk_080E2B64[6][8][0x64];
 
 // 44BB8
 void RoomRotationHandler(void)

@@ -11,7 +11,33 @@
 #include "constants/songs.h"
 #include "structs/variables.h"
 
-extern const u8 gUnk_081166F8[4][4];
+// 0x1166f8
+const u8 gUnk_081166F8[4][4] = {
+    [0] = {
+        [0] = 1,
+        [1] = 2,
+        [2] = 3,
+        [3] = 4
+    },
+    [1] = {
+        [0] = 1,
+        [1] = 5,
+        [2] = 6,
+        [3] = 0
+    },
+    [2] = {
+        [0] = 1,
+        [1] = 2,
+        [2] = 5,
+        [3] = 4
+    },
+    [3] = {
+        [0] = 1,
+        [1] = 3,
+        [2] = 4,
+        [3] = 0
+    }
+};
 
 // 39D8C
 void PauseMenuScreenInit(void)

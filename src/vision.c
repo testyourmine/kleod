@@ -21,8 +21,11 @@
 #include "data/trig.h"
 #include "structs/variables.h"
 
-extern u16 gUnk_080D927C[BG_PLTT_SIZE/2]; // TODO: type
-extern u16 gUnk_080D947C[0x9600/2]; // TODO: type
+// 0xd927c
+const u8 gUnk_080D927C[BG_PLTT_SIZE] = INCBIN_U8("data/unk_D927C.pal");
+
+// 0xd947c
+const u8 gUnk_080D947C[0x9600] = INCBIN_U8("data/unk_D947C.gfx");
 
 extern u32 *gUnk_0818B7AC[6*2];
 

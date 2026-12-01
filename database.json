@@ -6521,6 +6521,86 @@
         "size": 1
     },
     {
+        "path": "unk_D927C.pal",
+        "count": "0x200",
+        "addr": {
+            "us": "0xD927C"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_D947C.gfx",
+        "count": "0x9600",
+        "addr": {
+            "us": "0xD947C"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116780.pal",
+        "count": "0x20",
+        "addr": {
+            "us": "0x116780"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_1167A0.pal",
+        "count": "0x20",
+        "addr": {
+            "us": "0x1167A0"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_1167C0.pal",
+        "count": "0x20",
+        "addr": {
+            "us": "0x1167C0"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_1167E0.pal",
+        "count": "0x20",
+        "addr": {
+            "us": "0x1167E0"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116800.pal",
+        "count": "0x20",
+        "addr": {
+            "us": "0x116800"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116820.pal",
+        "count": "0x20",
+        "addr": {
+            "us": "0x116820"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116840.pal",
+        "count": "0x20",
+        "addr": {
+            "us": "0x116840"
+        },
+        "size": 1
+    },
+    {
+        "path": "unk_116860.pal",
+        "count": "0x20",
+        "addr": {
+            "us": "0x116860"
+        },
+        "size": 1
+    },
+    {
         "path": "unk_116AAA.pal",
         "count": "0x60",
         "addr": {

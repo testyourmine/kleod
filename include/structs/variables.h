@@ -1105,4 +1105,47 @@ struct Unk_080D89A8 {
     s32 unk4;
 };
 
+struct Unk_080D90D0 {
+    u8 unk0;
+    s8 unk1_0:4;
+    s8 unk1_4:4;
+    u8 pad2[0x4 - 0x2];
+};
+
+struct Unk_080E2B64_0 {
+    u16 unk0;
+    u16 unk2;
+    u8 unk4;
+    u8 unk5;
+    u16 unk6;
+};
+struct Unk_080E2B64 {
+    struct Unk_080E2B64_0 unk0[5];
+    u8 unk28;
+    u8 unk29;
+    u8 pad2A[0x2C - 0x2A];
+};
+
+struct Unk_08116464 {
+    u16 unk0;
+    u16 unk2;
+    u8 unk4;
+    u8 unk5;
+    u8 unk6;
+    u8 unk7;
+    u8 unk8;
+    u8 pad9[0xC - 0x9];
+};
+
+struct Unk_08116590 {
+    u16 unk0;
+    u16 unk2;
+    u8 unk4;
+    u8 unk5;
+    u8 unk6;
+    u8 unk7;
+    u8 unk8;
+    u8 pad9[0xC - 0x9];
+};
+
 #endif // GUARD_VARIABLES_H

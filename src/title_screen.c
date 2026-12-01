@@ -10,21 +10,10 @@
 #include "wait_for_next_frame.h"
 #include "data/data_08077E28.h"
 #include "data/data_08078FC8.h"
+#include "data/data_080E2A7C.h"
 #include "data/data_0818BBBC.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
-
-struct Unk_08116590 {
-    u16 unk0;
-    u16 unk2;
-    u8 unk4;
-    u8 unk5;
-    u8 unk6;
-    u8 unk7;
-    u8 unk8;
-    u8 pad9[0xC - 0x9];
-};
-extern const struct Unk_08116590 gUnk_08116590[12];
 
 // 0x11779c
 const u8 gUnk_0811779C[8] = {

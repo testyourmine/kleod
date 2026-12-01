@@ -11,21 +11,10 @@
 #include "data/data_0805C4E8.h"
 #include "data/data_08077E28.h"
 #include "data/data_08078FC8.h"
+#include "data/data_080E2A7C.h"
 #include "data/trig.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
-
-struct Unk_08116464 {
-    u16 unk0;
-    u16 unk2;
-    u8 unk4;
-    u8 unk5;
-    u8 unk6;
-    u8 unk7;
-    u8 unk8;
-    u8 pad9[0xC - 0x9];
-};
-extern struct Unk_08116464 gUnk_08116464[];
 
 // 0x117120
 const u8 gUnk_08117120[10] = {

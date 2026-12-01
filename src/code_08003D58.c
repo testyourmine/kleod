@@ -14,29 +14,80 @@
 #include "data/data_0805C4E8.h"
 #include "data/data_08078FC8.h"
 #include "data/data_0807D808.h"
+#include "data/data_080E2A7C.h"
 #include "data/trig.h"
 #include "structs/variables.h"
 
-struct Unk_080E2B64_0 {
-    u16 unk0;
-    u16 unk2;
-    u8 unk4;
-    u8 unk5;
-    u16 unk6;
+// pointers to "load level" functions
+// 0x116620
+void (*const gUnk_08116620[6][9])(void) = {
+    [0] = {
+        [0] = LoadEntityGraphics_World1Select,
+        [1] = LoadEntityGraphics_World1Level1,
+        [2] = LoadEntityGraphics_World1Level2,
+        [3] = LoadEntityGraphics_World1Level3,
+        [4] = LoadEntityGraphics_World1Level4,
+        [5] = LoadEntityGraphics_World1Level5,
+        [6] = LoadEntityGraphics_World1Level6,
+        [7] = LoadEntityGraphics_World1Level7,
+        [8] = LoadEntityGraphics_World1Boss
+    },
+    [1] = {
+        [0] = LoadEntityGraphics_World2Select,
+        [1] = LoadEntityGraphics_World2Level1,
+        [2] = LoadEntityGraphics_World2Level2,
+        [3] = LoadEntityGraphics_World2Level3,
+        [4] = LoadEntityGraphics_World2Level4,
+        [5] = LoadEntityGraphics_World2Level5,
+        [6] = LoadEntityGraphics_World2Level6,
+        [7] = LoadEntityGraphics_World2Level7,
+        [8] = LoadEntityGraphics_World2Boss
+    },
+    [2] = {
+        [0] = LoadEntityGraphics_World3Select,
+        [1] = LoadEntityGraphics_World3Level1,
+        [2] = LoadEntityGraphics_World3Level2,
+        [3] = LoadEntityGraphics_World3Level3,
+        [4] = LoadEntityGraphics_World3Level4,
+        [5] = LoadEntityGraphics_World3Level5,
+        [6] = LoadEntityGraphics_World3Level6,
+        [7] = LoadEntityGraphics_World3Level7,
+        [8] = LoadEntityGraphics_World3Boss
+    },
+    [3] = {
+        [0] = LoadEntityGraphics_World4Select,
+        [1] = LoadEntityGraphics_World4Level1,
+        [2] = LoadEntityGraphics_World4Level2,
+        [3] = LoadEntityGraphics_World4Level3,
+        [4] = LoadEntityGraphics_World4Level4,
+        [5] = LoadEntityGraphics_World4Level5,
+        [6] = LoadEntityGraphics_World4Level6,
+        [7] = LoadEntityGraphics_World4Level7,
+        [8] = LoadEntityGraphics_World4Boss
+    },
+    [4] = {
+        [0] = LoadEntityGraphics_World5Select,
+        [1] = LoadEntityGraphics_World5Level1,
+        [2] = LoadEntityGraphics_World5Level2,
+        [3] = LoadEntityGraphics_World5Level3,
+        [4] = LoadEntityGraphics_World5Level4,
+        [5] = LoadEntityGraphics_World5Level5,
+        [6] = LoadEntityGraphics_World5Level6,
+        [7] = LoadEntityGraphics_World5Level7,
+        [8] = LoadEntityGraphics_World5Boss
+    },
+    [5] = {
+        [0] = LoadEntityGraphics_World6Select_Unused,
+        [1] = LoadEntityGraphics_Ex1,
+        [2] = LoadEntityGraphics_Ex2,
+        [3] = LoadEntityGraphics_Ex3,
+        [4] = LoadEntityGraphics_Ex3,
+        [5] = LoadEntityGraphics_Ex3,
+        [6] = LoadEntityGraphics_Ex3,
+        [7] = LoadEntityGraphics_Ex3,
+        [8] = LoadEntityGraphics_FinalBoss
+    }
 };
-struct Unk_080E2B64 {
-    struct Unk_080E2B64_0 unk0[5];
-    u8 unk28;
-    u8 unk29;
-    u8 pad2A[0x2C - 0x2A];
-};
-extern struct Unk_080E2B64 gUnk_080E2B64[6][8][0x64];
-
-extern const union Unk_03000820 gUnk_080E2A7C;
-
-extern const u8 gUnk_080E2A84[0x6][0x8];
-
-extern void (*gUnk_08116620[6][9])(void); // pointers to "load level" functions
 
 extern const struct Unk_0300466C *gUnk_0818B8E0[6][9];
 
