@@ -16,14 +16,10 @@
 #include "data/data_080D9094.h"
 #include "data/data_080E2A7C.h"
 #include "data/data_08116888.h"
+#include "data/data_0818B704.h"
 #include "data/trig.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
-
-extern const s8 gUnk_0818B8D0[8][2];
-
-extern void *gUnk_0818B7DC[];
-extern const struct Unk_0300466C *gUnk_0818B8E0[6][9];
 
 // 14184
 struct Unk_08014184 sub_08014184(u16 arg1, u16 arg2, u8 arg3)

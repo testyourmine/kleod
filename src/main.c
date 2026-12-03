@@ -9,6 +9,7 @@
 #include "heap.h"
 #include "interrupts.h"
 #include "rand.h"
+#include "data/data_0818B704.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
 
@@ -172,9 +173,6 @@ const u8 gUnk_080D9150[3][100] = {
         0, 0 
     }
 };
-
-extern void *gUnk_0818B8A8[10];
-extern const struct Unk_0300466C *gUnk_0818B8E0[6][9];
 
 extern void IntrMain(void);
 

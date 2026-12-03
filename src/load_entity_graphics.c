@@ -6,9 +6,8 @@
 #include "data/data_0805C4E8.h"
 #include "data/data_08077E28.h"
 #include "data/data_0807D808.h"
+#include "data/data_0818B704.h"
 #include "structs/variables.h"
-
-extern void *gUnk_0818B800[6][7];
 
 /*
     TODO: May have used macros like these.

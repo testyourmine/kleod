@@ -296,7 +296,7 @@ SECTIONS {
         src/data/data_08188E5C.o(.data);
         src/data/data_08052684.o(.data);
         src/data/data_08189AFC.o(.data);
-        asm/data/data_08189E84.o(.data);
+        src/data/data_0818B704.o(.data);
         src/data/data_0818BBBC.o(.data);
     } >rom
 

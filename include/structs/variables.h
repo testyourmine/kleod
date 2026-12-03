@@ -465,7 +465,7 @@ struct Unk_0300542C {
     /* 0x9 */ s8 unk9; // related to Y position
     /* 0xA */ u8 padA[0xC - 0xA];
 }; /* size = 0xC */
-extern struct Unk_0300542C *gUnk_0300542C;
+extern const struct Unk_0300542C *gUnk_0300542C;
 
 struct Unk_03005220 {
     /* 0x00_0 */ u32 hearts:2; // hearts
@@ -1146,6 +1146,18 @@ struct Unk_08116590 {
     u8 unk7;
     u8 unk8;
     u8 pad9[0xC - 0x9];
+};
+
+struct Unk_08189F04 {
+    u16 unk0;
+    u16 unk2;
+    u8 unk4;
+    u8 unk5;
+    u8 unk6;
+    u8 unk7;
+    u8 unk8;
+    u8 unk9;
+    u8 padA[0xC - 0xA];
 };
 
 #endif // GUARD_VARIABLES_H

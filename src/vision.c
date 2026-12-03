@@ -18,6 +18,7 @@
 #include "data/data_08051BD4.h"
 #include "data/data_080D2E88.h"
 #include "data/data_08188E5C.h"
+#include "data/data_0818B704.h"
 #include "data/trig.h"
 #include "structs/variables.h"
 
@@ -26,8 +27,6 @@ const u8 gUnk_080D927C[BG_PLTT_SIZE] = INCBIN_U8("data/unk_D927C.pal");
 
 // 0xd947c
 const u8 gUnk_080D947C[0x9600] = INCBIN_U8("data/unk_D947C.gfx");
-
-extern u32 *gUnk_0818B7AC[6*2];
 
 // 1158
 void VisionAndVisionSelectInit(void)
@@ -387,7 +386,7 @@ void PuzzleStageScrollUpdate(void)
 {
     // Normal scrolling
     u16 sp0;
-    struct Unk_0300542C *var_r2;
+    const struct Unk_0300542C *var_r2;
     u16 var_ip;
     struct ScrollOffset scrollOffset;
     u16 var_r8;

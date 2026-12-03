@@ -15,6 +15,7 @@
 #include "data/data_08078FC8.h"
 #include "data/data_0807D808.h"
 #include "data/data_080E2A7C.h"
+#include "data/data_0818B704.h"
 #include "data/trig.h"
 #include "structs/variables.h"
 
@@ -88,8 +89,6 @@ void (*const gUnk_08116620[6][9])(void) = {
         [8] = LoadEntityGraphics_FinalBoss
     }
 };
-
-extern const struct Unk_0300466C *gUnk_0818B8E0[6][9];
 
 extern void sub_0801C82C(u32); // should be u8 param
 

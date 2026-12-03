@@ -38,19 +38,6 @@ const u16 gUnk_081177C4[16] = {
     0x0
 };
 
-struct Unk_08189F04 {
-    u16 unk0;
-    u16 unk2;
-    u8 unk4;
-    u8 unk5;
-    u8 unk6;
-    u8 unk7;
-    u8 unk8;
-    u8 unk9;
-    u8 padA[0xC - 0xA];
-};
-extern const struct Unk_08189F04 gUnk_08189F04[0x20][0x10];
-
 void sub_0804BFD0(void);
 void sub_0804C0D4(void);
 void CutsceneHandler(void);

@@ -20,12 +20,10 @@
 #include "data/data_080D2E88.h"
 #include "data/data_080E2A7C.h"
 #include "data/data_08116888.h"
+#include "data/data_0818B704.h"
 #include "data/trig.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
-
-extern const struct Unk_0300466C *gUnk_0818B8E0[6][9];
-extern const void *gUnk_0818B9F8[];
 
 // 3C808
 void sub_0803C808(void)

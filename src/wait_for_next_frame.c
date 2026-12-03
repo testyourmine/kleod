@@ -12,10 +12,9 @@
 #include "rand.h"
 #include "util.h"
 #include "data/data_080D2E88.h"
+#include "data/data_0818B704.h"
 #include "data/trig.h"
 #include "structs/variables.h"
-
-extern struct Unk_0300542C *gUnk_0818B704[6][7];
 
 // BFF4
 void CommonWaitForNextFrame(void)

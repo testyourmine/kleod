@@ -413,3 +413,5191 @@ const struct Unk_0300466C * gUnk_08189E84[32] = {
     [30] = NULL,
     [31] = NULL
 };
+
+// 0x189f04
+struct Unk_08189F04 gUnk_08189F04[32][16] = {
+    [0] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [1] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [2] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [3] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [4] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 21,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [9] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 22,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [10] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 23,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [11] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 24,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [12] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 25,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [13] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [5] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 80,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 80,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 80,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 80,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 21,
+            .unk8 = 80,
+            .unk9 = 2
+        },
+        [9] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 22,
+            .unk8 = 80,
+            .unk9 = 2
+        },
+        [10] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 23,
+            .unk8 = 80,
+            .unk9 = 2
+        },
+        [11] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 24,
+            .unk8 = 80,
+            .unk9 = 2
+        },
+        [12] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 25,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [13] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [6] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 21,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [9] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [7] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [8] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [9] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [10] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [11] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [12] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [13] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 21,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [9] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 22,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [10] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [14] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [15] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [16] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 21,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [9] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [17] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [18] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [19] = {
+        [0] = {
+            .unk0 = 0xEC,
+            .unk2 = 0x9F,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 13,
+            .unk8 = 74,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 14,
+            .unk8 = 75,
+            .unk9 = 2
+        },
+        [2] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 15,
+            .unk8 = 76,
+            .unk9 = 2
+        },
+        [3] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 16,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [4] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 17,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [5] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 18,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [6] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 19,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [7] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 20,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [8] = {
+            .unk0 = 0x10,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 21,
+            .unk8 = 77,
+            .unk9 = 2
+        },
+        [9] = {
+            .unk0 = 0xFFFF,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [20] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [21] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [22] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [23] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [24] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [25] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [26] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [27] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [28] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [29] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [30] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    },
+    [31] = {
+        [0] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [1] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [2] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [3] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [4] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [5] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [6] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [7] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [8] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [9] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [10] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [11] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [12] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [13] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [14] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        },
+        [15] = {
+            .unk0 = 0x0,
+            .unk2 = 0x0,
+            .unk4 = 0,
+            .unk5 = 0,
+            .unk6 = 0,
+            .unk7 = 0,
+            .unk8 = 0,
+            .unk9 = 0
+        }
+    }
+};

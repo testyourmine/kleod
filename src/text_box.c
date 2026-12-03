@@ -6,6 +6,7 @@
 #include "main.h"
 #include "pause_menu.h"
 #include "wait_for_next_frame.h"
+#include "data/data_0818B704.h"
 #include "data/data_0818BBBC.h"
 #include "constants/songs.h"
 #include "structs/variables.h"
@@ -46,10 +47,6 @@ const u16 gUnk_0811769C[32][4] = {
     [30] = { 4, 1, 23, 97 },
     [31] = { 6, 5, 255, 255 }
 };
-
-extern const u32 *gUnk_0818BA3C[0x20];
-extern const u32 *gUnk_0818BABC[0x20];
-extern const u32 *gUnk_0818BB3C[0x20];
 
 // 47ABC
 void sub_08047ABC(void)
