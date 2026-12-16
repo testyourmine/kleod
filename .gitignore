@@ -46,6 +46,7 @@ sound/songs/midi/*.s
 src/*.s
 tags
 tools/agbcc
+tools/arm-000512
 tools/binutils
 types_*.taghl
 *.zip

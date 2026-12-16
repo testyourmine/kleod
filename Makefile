@@ -5,9 +5,10 @@ COMPARE := 1
 endif
 
 CPP := $(CC) -E
+export TOOLCHAIN_ARM = /home/testyourmine/kleod/tools/arm-000512/
 TOOLCHAIN ?= arm-none-eabi-
 AS := $(TOOLCHAIN)as
-LD := $(TOOLCHAIN)ld
+LD := $(TOOLCHAIN_ARM)bin/thumb-elf-ld
 OBJCOPY := $(TOOLCHAIN)objcopy
 OBJDUMP := $(TOOLCHAIN)objdump
 
@@ -102,14 +103,14 @@ OBJS_REL := $(patsubst $(OBJ_DIR)/%,%,$(OBJS))
 SUBDIRS  := $(sort $(dir $(OBJS)))
 $(shell mkdir -p $(SUBDIRS))
 
-TOOLDIRS := $(filter-out tools/agbcc tools/extractor.py tools/binutils,$(wildcard tools/*))
+TOOLDIRS := $(filter-out tools/agbcc tools/arm-000512 tools/extractor.py tools/binutils,$(wildcard tools/*))
 TOOLBASE = $(TOOLDIRS:tools/%=%)
 TOOLS = $(foreach tool,$(TOOLBASE),tools/$(tool)/$(tool)$(EXE))
 
-$(C_BUILDDIR)/m4a.o: CC1 := tools/agbcc/bin/old_agbcc
+#$(C_BUILDDIR)/m4a.o: CC1 := tools/agbcc/bin/old_agbcc
 $(C_BUILDDIR)/m4a.o: CFLAGS := -mthumb-interwork -Wimplicit -Wparentheses -Werror -O2 -fhex-asm -g
 
-$(C_BUILDDIR)/eeprom.o: CC1 := tools/agbcc/bin/old_agbcc
+#$(C_BUILDDIR)/eeprom.o: CC1 := tools/agbcc/bin/old_agbcc
 $(C_BUILDDIR)/eeprom.o: CFLAGS := -mthumb-interwork -Wimplicit -Wparentheses -Werror -O1 -fhex-asm -g
 
 .PHONY: all rom tools clean-tools mostlyclean clean compare extract tidy $(TOOLDIRS)

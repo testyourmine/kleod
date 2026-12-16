@@ -3,17 +3,15 @@ ENTRY(__start)
 gNumMusicPlayers = 4;
 gMaxLines = 0;
 
-MEMORY {
-    ewram (w!x) : ORIGIN = 0x02000000, LENGTH = 256K
-    iwram (w!x) : ORIGIN = 0x03000000, LENGTH = 32K
-    rom (rx) : ORIGIN = 0x08000000, LENGTH = 32M
-}
-
 SECTIONS {
-    ewram (NOLOAD) : ALIGN(4) {
-    } >ewram
+    . = 0x2000000;
+    ewram 0x2000000 (NOLOAD) :
+    {
+    }
 
-    iwram (NOLOAD) : ALIGN(4) {
+    . = 0x3000000;
+    iwram 0x3000000 (NOLOAD) :
+    {
         . = 0x00000000; src/wait_for_next_frame.o(.bss);
         . = 0x00000004; gUnk_03000004 = .;
         . = 0x00000008; gMPlayTrack_0 = .;
@@ -214,7 +212,9 @@ SECTIONS {
         . = 0x000066F0; gEepromConfig = .;
     } >iwram
 
-    rom : ALIGN(4) {
+    . = 0x8000000;
+    rom 0x8000000 :
+    {
         asm/crt0.o(.text);
         asm/heap_arm.o(.text);
         asm/rand_arm.o(.text);
@@ -260,7 +260,8 @@ SECTIONS {
         asm/thunk.o(.text);
     } >rom
 
-    rodata : ALIGN(4) {
+    .rodata :
+    {
         src/data/data_08051BD4.o(.rodata);
         src/data/data_08052684.o(.rodata);
         src/data/data_0805769C.o(.rodata);
@@ -292,7 +293,8 @@ SECTIONS {
         src/eeprom.o(.rodata);
     } >rom
 
-    data : ALIGN(4) {
+    .data :
+    {
         src/data/data_08188E5C.o(.data);
         src/data/data_08052684.o(.data);
         src/data/data_08189AFC.o(.data);
